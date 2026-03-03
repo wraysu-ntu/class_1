@@ -1,5 +1,10 @@
 # Spatial Analysis Project - Week 1
 
+## 🌐 Live Demo
+**Interactive Map**: [https://hankc0215.github.io/EX2/](https://hankc0215.github.io/EX2/)
+
+*Note: Enable GitHub Pages in repository settings (Source: Deploy from branch → experiment/docs) to activate.*
+
 ## 專案概述
 這是一個空間分析專案，主要功能包括：
 - 串接中央氣象署 (CWA) 自動氣象站觀測 API
