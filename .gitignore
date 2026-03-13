@@ -60,9 +60,10 @@ Thumbs.db
 outputs/*.png
 outputs/*.jpg
 outputs/*.pdf
-outputs/*.html
 outputs/*.json
-outputs/*.csv
+# Allow HTML and CSV files for maps and data
+!outputs/*.html
+!outputs/*.csv
 
 # Jupyter Notebook
 .ipynb_checkpoints
